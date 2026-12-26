@@ -1,0 +1,7 @@
+group	sample_id	gvcf_path
+ad_yes	SAMPLE_A1	/path/to/gvcfs/SAMPLE_A1.g.vcf.gz
+ad_yes	SAMPLE_A2	/path/to/gvcfs/SAMPLE_A2.g.vcf.gz
+ad_yes	SAMPLE_A3	/path/to/gvcfs/SAMPLE_A3.g.vcf.gz
+ad_no	SAMPLE_B1	/path/to/gvcfs/SAMPLE_B1.g.vcf.gz
+ad_no	SAMPLE_B2	/path/to/gvcfs/SAMPLE_B2.g.vcf.gz
+ad_no	SAMPLE_B3	/path/to/gvcfs/SAMPLE_B3.g.vcf.gz
